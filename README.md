@@ -37,18 +37,18 @@
 |---|---|---|
 | **[PLaMo 論文翻訳](https://github.com/takuto-yamamoto/plamo-portfolio)** | 英語論文のPDFを、レイアウトを保ったまま日本語にする。翻訳は手元のLLMだけで完結 | JavaScript, pdf.js, Ollama |
 | **[因果推論支援ツール](https://github.com/takuto-yamamoto/causal-inference-tool)** | 相関で絞った候補の因果の向きをLLMが推定し、迷うものは人間の判断に回して因果グラフに描く | Python, pandas, pyvis |
-| **[DCF感応度分析](https://github.com/takuto-yamamoto/dcf-sensitivity-analysis)** ・ [開く](https://takuto-yamamoto.github.io/dcf-sensitivity-analysis/) | 割引率と成長率を動かすと、企業価値がその場で再計算される | JavaScript, SVG |
+| **[DCF感応度分析](https://github.com/takuto-yamamoto/dcf-sensitivity-analysis)** | 割引率と成長率を動かすと、企業価値がその場で再計算される（[試す](https://takuto-yamamoto.github.io/dcf-sensitivity-analysis/)） | JavaScript, SVG |
 
 ## 毎日使うアプリ / Apps
 
 どれもインストールなしで、ブラウザからすぐ使えます。
 
-| | できること |
-|---|---|
-| **[復習マネージャー](https://takuto-yamamoto.github.io/review.log/)** ・ [コード](https://github.com/takuto-yamamoto/review.log) | 復習のタイミング、学習計画、ToDoをまとめて管理。複数の端末で同期できる |
-| **[単語カード](https://takuto-yamamoto.github.io/flashcard/)** ・ [コード](https://github.com/takuto-yamamoto/flashcard) | オフラインでも使える単語カード |
-| **[ねむり帳](https://takuto-yamamoto.github.io/sleep/)** ・ [コード](https://github.com/takuto-yamamoto/sleep) | 睡眠時間と睡眠負債の移り変わりを記録 |
-| **[PDF分割ツール](https://takuto-yamamoto.github.io/PDF-Splitter/)** ・ [コード](https://github.com/takuto-yamamoto/PDF-Splitter) | 容量や文字数の上限でPDFを分割。ファイルは外部に送信されない |
+| | できること | コード |
+|---|---|---|
+| **[復習マネージャー](https://takuto-yamamoto.github.io/review.log/)** | 復習のタイミング、学習計画、ToDoをまとめて管理。複数の端末で同期できる | [GitHub](https://github.com/takuto-yamamoto/review.log) |
+| **[単語カード](https://takuto-yamamoto.github.io/flashcard/)** | オフラインでも使える単語カード | [GitHub](https://github.com/takuto-yamamoto/flashcard) |
+| **[ねむり帳](https://takuto-yamamoto.github.io/sleep/)** | 睡眠時間と睡眠負債の移り変わりを記録 | [GitHub](https://github.com/takuto-yamamoto/sleep) |
+| **[PDF分割ツール](https://takuto-yamamoto.github.io/PDF-Splitter/)** | 容量や文字数の上限でPDFを分割。ファイルは外部に送信されない | [GitHub](https://github.com/takuto-yamamoto/PDF-Splitter) |
 
 ## いま / Now
 
